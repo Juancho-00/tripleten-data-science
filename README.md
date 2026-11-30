@@ -1,6 +1,6 @@
 # TripleTen Data Science Bootcamp
 
-Mis proyectos del bootcamp de **Data Science de TripleTen**, del primer `strip()` a una prueba de hipótesis con datos sacados por web scraping.
+Mis proyectos del bootcamp de **Data Science de TripleTen**, del primer `strip()` a mi primer modelo de machine learning.
 
 Cada proyecto parte de una pregunta de negocio real (qué plan deja más dinero, dónde poner la publicidad, qué afecta la duración de un viaje) y termina en una respuesta con números y una recomendación, no solo en un notebook que corre.
 
@@ -18,6 +18,7 @@ Cada proyecto parte de una pregunta de negocio real (qué plan deja más dinero,
 | 06 | [Ice: videojuegos](<./Sprint 6 - Proyecto 6>) | ¿En qué juegos invertir la campaña de 2017? | EDA, análisis por región, hipótesis | pandas, seaborn, SciPy |
 | 07 | [Vehicles Dashboard](<./Sprint 7 - Proyecto 7>) | ¿Cómo explorar un mercado de autos usados sin abrir un notebook? | App web, despliegue · [App en vivo](https://vehicles-dashboard-jpq.onrender.com) | Streamlit, Plotly, Render |
 | 08 | [Zuber: taxis en Chicago](<./Sprint 8 - Proyecto 8>) | ¿Los sábados lluviosos alargan el viaje al aeropuerto? | Web scraping, SQL, prueba de hipótesis | BeautifulSoup, PostgreSQL, SciPy |
+| 10 | [Megaline: recomendación de planes](<./Sprint 10 - Proyecto 10>) | ¿Puede un modelo recomendar Smart o Ultra solo con el consumo del cliente? | Clasificación, ajuste de hiperparámetros, prueba de cordura | scikit-learn, joblib |
 
 ## Entorno
 
@@ -40,7 +41,8 @@ tripleten-data-science/
 ├── Sprint 5 - Proyecto 5/    ← Análisis estadístico
 ├── Sprint 6 - Proyecto 6/    ← Proyecto integrado (Módulo 1)
 ├── Sprint 7 - Proyecto 7/    ← Desarrollo de software (app web)
-└── Sprint 8 - Proyecto 8/    ← SQL
+├── Sprint 8 - Proyecto 8/    ← SQL
+└── Sprint 10 - Proyecto 10/  ← Introducción al machine learning
 ```
 
 Cada carpeta tiene su propio `README.md` con el problema, los hallazgos y las decisiones que tomé en el camino.
