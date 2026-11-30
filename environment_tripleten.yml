@@ -22,6 +22,8 @@ dependencies:
   - requests
   - beautifulsoup4
   - lxml
+  # Machine learning (Sprint 10)
+  - scikit-learn
   # Notebooks en VS Code
   - ipykernel
   - nbformat
