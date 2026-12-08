@@ -1,6 +1,6 @@
 # TripleTen Data Science Bootcamp
 
-Mis proyectos del bootcamp de **Data Science de TripleTen**, del primer `strip()` a mi primer modelo de machine learning.
+Mis proyectos del bootcamp de **Data Science de TripleTen**, del primer `strip()` a modelos de machine learning que predicen qué clientes se van.
 
 Cada proyecto parte de una pregunta de negocio real (qué plan deja más dinero, dónde poner la publicidad, qué afecta la duración de un viaje) y termina en una respuesta con números y una recomendación, no solo en un notebook que corre.
 
@@ -19,6 +19,7 @@ Cada proyecto parte de una pregunta de negocio real (qué plan deja más dinero,
 | 07 | [Vehicles Dashboard](<./Sprint 7 - Proyecto 7>) | ¿Cómo explorar un mercado de autos usados sin abrir un notebook? | App web, despliegue · [App en vivo](https://vehicles-dashboard-jpq.onrender.com) | Streamlit, Plotly, Render |
 | 08 | [Zuber: taxis en Chicago](<./Sprint 8 - Proyecto 8>) | ¿Los sábados lluviosos alargan el viaje al aeropuerto? | Web scraping, SQL, prueba de hipótesis | BeautifulSoup, PostgreSQL, SciPy |
 | 10 | [Megaline: recomendación de planes](<./Sprint 10 - Proyecto 10>) | ¿Puede un modelo recomendar Smart o Ultra solo con el consumo del cliente? | Clasificación, ajuste de hiperparámetros, prueba de cordura | scikit-learn, joblib |
+| 11 | [Beta Bank: abandono de clientes](<./Sprint 11 - Proyecto 11>) | ¿Puede un modelo anticipar qué clientes están por dejar el banco? | Clases desbalanceadas, F1, AUC-ROC, class_weight, sobremuestreo, umbral | scikit-learn, joblib |
 
 ## Entorno
 
@@ -42,7 +43,8 @@ tripleten-data-science/
 ├── Sprint 6 - Proyecto 6/    ← Proyecto integrado (Módulo 1)
 ├── Sprint 7 - Proyecto 7/    ← Desarrollo de software (app web)
 ├── Sprint 8 - Proyecto 8/    ← SQL
-└── Sprint 10 - Proyecto 10/  ← Introducción al machine learning
+├── Sprint 10 - Proyecto 10/  ← Introducción al machine learning
+└── Sprint 11 - Proyecto 11/  ← Aprendizaje supervisado
 ```
 
 Cada carpeta tiene su propio `README.md` con el problema, los hallazgos y las decisiones que tomé en el camino.
