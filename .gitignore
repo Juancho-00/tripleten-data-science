@@ -8,14 +8,14 @@
 !/environment_tripleten.yml
 
 # Proyectos publicados
-!/Sprint 1 - Proyecto 1/
-!/Sprint 2 - Proyecto 2/
-!/Sprint 3 - Proyecto 3/
-!/Sprint 4 - Proyecto 4/
-!/Sprint 5 - Proyecto 5/
-!/Sprint 6 - Proyecto 6/
-!/Sprint 7 - Proyecto 7/
-!/Sprint 8 - Proyecto 8/
+!/Sprint 01 - Proyecto 01/
+!/Sprint 02 - Proyecto 02/
+!/Sprint 03 - Proyecto 03/
+!/Sprint 04 - Proyecto 04/
+!/Sprint 05 - Proyecto 05/
+!/Sprint 06 - Proyecto 06/
+!/Sprint 07 - Proyecto 07/
+!/Sprint 08 - Proyecto 08/
 
 !/Sprint 10 - Proyecto 10/
 !/Sprint 11 - Proyecto 11/
@@ -25,7 +25,7 @@
 *_tripleten.ipynb
 
 # Archivos demasiado pesados para GitHub (> 50 MB)
-/Sprint 4 - Proyecto 4/order_products.csv
+/Sprint 04 - Proyecto 04/order_products.csv
 
 # Python / Jupyter
 __pycache__/

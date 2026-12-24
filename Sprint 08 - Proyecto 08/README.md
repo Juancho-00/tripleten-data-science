@@ -31,7 +31,7 @@ El análisis completo, con el código, los gráficos y las conclusiones, está e
 ## Estructura
 
 ```
-Sprint 8 - Proyecto 8/
+Sprint 08 - Proyecto 08/
 ├── README.md                            ← este archivo
 ├── data/
 │   ├── chicago_weather_nov_2017.csv     ← clima obtenido por web scraping
@@ -62,7 +62,7 @@ conda env create -f environment_tripleten.yml
 conda activate TripleTen
 
 # 3. Abrir el notebook y ejecutarlo desde la carpeta notebooks/
-#    Sprint 8 - Proyecto 8/notebooks/P08_zuber_taxis_chicago.ipynb
+#    Sprint 08 - Proyecto 08/notebooks/P08_zuber_taxis_chicago.ipynb
 ```
 
 Las consultas SQL se ejecutaron en la base de datos de la plataforma de TripleTen. Sus resultados están en `data/` para que el notebook se pueda ejecutar sin conexión a la base de datos.
