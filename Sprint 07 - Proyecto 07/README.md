@@ -21,7 +21,7 @@ El detalle del análisis está en [`notebooks/EDA.ipynb`](notebooks/EDA.ipynb). 
 ## Estructura
 
 ```
-Sprint 7 - Proyecto 7/
+Sprint 07 - Proyecto 07/
 ├── README.md            ← este archivo
 ├── app.py               ← aplicación Streamlit
 ├── requirements.txt     ← dependencias para el despliegue
@@ -44,7 +44,7 @@ Sprint 7 - Proyecto 7/
 ```bash
 # 1. Clonar el repositorio
 git clone https://github.com/Juancho-00/tripleten-data-science.git
-cd "tripleten-data-science/Sprint 7 - Proyecto 7"
+cd "tripleten-data-science/Sprint 07 - Proyecto 07"
 
 # 2. Instalar dependencias (en un entorno virtual o de anaconda)
 pip install -r requirements.txt
