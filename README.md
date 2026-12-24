@@ -20,6 +20,7 @@ Cada proyecto parte de una pregunta de negocio real (qué plan deja más dinero,
 | 08 | [Zuber: taxis en Chicago](<./Sprint 8 - Proyecto 8>) | ¿Los sábados lluviosos alargan el viaje al aeropuerto? | Web scraping, SQL, prueba de hipótesis | BeautifulSoup, PostgreSQL, SciPy |
 | 10 | [Megaline: recomendación de planes](<./Sprint 10 - Proyecto 10>) | ¿Puede un modelo recomendar Smart o Ultra solo con el consumo del cliente? | Clasificación, ajuste de hiperparámetros, prueba de cordura | scikit-learn, joblib |
 | 11 | [Beta Bank: abandono de clientes](<./Sprint 11 - Proyecto 11>) | ¿Puede un modelo anticipar qué clientes están por dejar el banco? | Clases desbalanceadas, F1, AUC-ROC, class_weight, sobremuestreo, umbral | scikit-learn, joblib |
+| 12 | [OilyGiant: dónde perforar](<./Sprint 12 - Proyecto 12>) | ¿En qué región conviene abrir 200 pozos sin arriesgar la inversión? | Regresión lineal, ganancia, bootstrapping, riesgo de pérdidas | scikit-learn, NumPy, joblib |
 
 ## Entorno
 
@@ -44,7 +45,8 @@ tripleten-data-science/
 ├── Sprint 7 - Proyecto 7/    ← Desarrollo de software (app web)
 ├── Sprint 8 - Proyecto 8/    ← SQL
 ├── Sprint 10 - Proyecto 10/  ← Introducción al machine learning
-└── Sprint 11 - Proyecto 11/  ← Aprendizaje supervisado
+├── Sprint 11 - Proyecto 11/  ← Aprendizaje supervisado
+└── Sprint 12 - Proyecto 12/  ← Aprendizaje automático en los negocios
 ```
 
 Cada carpeta tiene su propio `README.md` con el problema, los hallazgos y las decisiones que tomé en el camino.
