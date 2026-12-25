@@ -16,13 +16,19 @@
 !/Sprint 06 - Proyecto 06/
 !/Sprint 07 - Proyecto 07/
 !/Sprint 08 - Proyecto 08/
-
+!/Sprint 09 - Proyecto 09/
 !/Sprint 10 - Proyecto 10/
 !/Sprint 11 - Proyecto 11/
 !/Sprint 12 - Proyecto 12/
 
 # Versiones de los notebooks adaptadas a la plataforma de TripleTen (no se publican)
 *_tripleten.ipynb
+
+# Sprint 09: solo se publican el README y las plantillas de TripleTen (mi CV y mi carta no)
+/Sprint 09 - Proyecto 09/*
+!/Sprint 09 - Proyecto 09/README.md
+!/Sprint 09 - Proyecto 09/DA_CV_template_CPC_2_0.docx
+!/Sprint 09 - Proyecto 09/Cover_Letter_Template_CPC_2_0.docx
 
 # Archivos demasiado pesados para GitHub (> 50 MB)
 /Sprint 04 - Proyecto 04/order_products.csv

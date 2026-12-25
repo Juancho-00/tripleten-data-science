@@ -18,6 +18,7 @@ Cada proyecto parte de una pregunta de negocio real (qué plan deja más dinero,
 | 06 | [Ice: videojuegos](<./Sprint 06 - Proyecto 06>) | ¿En qué juegos invertir la campaña de 2017? | EDA, análisis por región, hipótesis | pandas, seaborn, SciPy |
 | 07 | [Vehicles Dashboard](<./Sprint 07 - Proyecto 07>) | ¿Cómo explorar un mercado de autos usados sin abrir un notebook? | App web, despliegue · [App en vivo](https://vehicles-dashboard-jpq.onrender.com) | Streamlit, Plotly, Render |
 | 08 | [Zuber: taxis en Chicago](<./Sprint 08 - Proyecto 08>) | ¿Los sábados lluviosos alargan el viaje al aeropuerto? | Web scraping, SQL, prueba de hipótesis | BeautifulSoup, PostgreSQL, SciPy |
+| 09 | [Marca profesional](<./Sprint 09 - Proyecto 09>) | ¿Cómo se convierte lo que sé hacer en una candidatura clara? | CV, carta de presentación, LinkedIn · [Portafolio](https://juancho-00.github.io) | Word, Notion, GitHub Pages |
 | 10 | [Megaline: recomendación de planes](<./Sprint 10 - Proyecto 10>) | ¿Puede un modelo recomendar Smart o Ultra solo con el consumo del cliente? | Clasificación, ajuste de hiperparámetros, prueba de cordura | scikit-learn, joblib |
 | 11 | [Beta Bank: abandono de clientes](<./Sprint 11 - Proyecto 11>) | ¿Puede un modelo anticipar qué clientes están por dejar el banco? | Clases desbalanceadas, F1, AUC-ROC, class_weight, sobremuestreo, umbral | scikit-learn, joblib |
 | 12 | [OilyGiant: dónde perforar](<./Sprint 12 - Proyecto 12>) | ¿En qué región conviene abrir 200 pozos sin arriesgar la inversión? | Regresión lineal, ganancia, bootstrapping, riesgo de pérdidas | scikit-learn, NumPy, joblib |
@@ -44,6 +45,7 @@ tripleten-data-science/
 ├── Sprint 06 - Proyecto 06/  ← Proyecto integrado (Módulo 1)
 ├── Sprint 07 - Proyecto 07/  ← Desarrollo de software (app web)
 ├── Sprint 08 - Proyecto 08/  ← SQL
+├── Sprint 09 - Proyecto 09/  ← Preparación de carrera
 ├── Sprint 10 - Proyecto 10/  ← Introducción al machine learning
 ├── Sprint 11 - Proyecto 11/  ← Aprendizaje supervisado
 └── Sprint 12 - Proyecto 12/  ← Aprendizaje automático en los negocios
