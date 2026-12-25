@@ -38,7 +38,7 @@ Los datos son de 3,214 usuarios que ya se cambiaron a Smart o Ultra, así que el
 
 - **Más árboles tampoco.** Desde 30 árboles el bosque se queda en una meseta del 81%, así que más árboles solo cuestan tiempo de cómputo.
 
-- **Escalar ayudó a la logística (+2 puntos), pero no lo suficiente.** Su frontera lineal casi no reconoce a los usuarios Ultra. Separarlos exige combinaciones de umbrales, que es justo lo que hacen los árboles de decisión.
+- **Escalar ayudó a la logística (+2 puntos), pero no lo suficiente.** La mejora viene de la convergencia: sin escalar, el algoritmo se detiene antes de tiempo, y con una tolerancia más estricta llega al mismo 0.7403. El límite es el modelo: su frontera lineal casi no reconoce a los usuarios Ultra. Separarlos exige combinaciones de umbrales, que es justo lo que hacen los árboles de decisión.
 
 ## Limitaciones
 
